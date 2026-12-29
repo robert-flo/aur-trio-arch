@@ -2,7 +2,7 @@ pkgbase = ravn-trio
 	pkgdesc = Trío PM/WK/RV local en herdr: pj-trio y plugin ravn.trio
 	pkgver = 0.3.2
 	pkgrel = 1
-	url = https://github.com/robert-flo/ravn-trio
+	url = https://github.com/robert-flo/aur-trio
 	arch = any
 	license = MIT
 	makedepends = make
@@ -14,7 +14,7 @@ pkgbase = ravn-trio
 	depends = herdr>=0.9.5
 	optdepends = tobi-try: clonar con try-clone el proyecto meta que falte (PJ_TRIO_CLONE_CMD)
 	options = !debug
-	source = ravn-trio-0.3.2.tar.gz::https://github.com/robert-flo/ravn-trio/archive/refs/tags/v0.3.2.tar.gz
-	sha256sums = 4908c992b61bd0145e0e304fe9e32599441e1ad9146dcb0b29d3061143c27aab
+	source = ravn-trio-0.3.2.tar.gz::https://github.com/robert-flo/aur-trio/archive/refs/tags/v0.3.2.tar.gz
+	sha256sums = e26cb05a69eeba88b94a53b9a4f8116415ec34020d32ebdb20c3495616916174
 
 pkgname = ravn-trio

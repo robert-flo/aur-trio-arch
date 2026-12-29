@@ -142,7 +142,7 @@ test_update_changes_version_and_resets_release() {
 
 test_pkgbuild_uses_tag_archive() {
   assert_file_line "$SOURCE_LINE" "$PACKAGE_DIR/PKGBUILD"
-  assert_file_line "url='https://github.com/robert-flo/ravn-trio'" "$PACKAGE_DIR/PKGBUILD"
+  assert_file_line "url='https://github.com/robert-flo/aur-trio'" "$PACKAGE_DIR/PKGBUILD"
 }
 
 test_check_sees_matching_package() {

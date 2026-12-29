@@ -1,6 +1,6 @@
-# ravn-trio-arch
+# aur-trio-arch
 
-Paquete Arch de [`ravn-trio`](https://github.com/robert-flo/ravn-trio): instala `pj-trio`
+Paquete Arch de [`aur-trio`](https://github.com/robert-flo/aur-trio): instala `pj-trio`
 (trío PM/WK/RV en herdr) y el plugin `ravn.trio`.
 
 - Comando: `/usr/bin/pj-trio` → `/usr/share/ravn/trio/pj-trio`
@@ -10,13 +10,13 @@ Paquete Arch de [`ravn-trio`](https://github.com/robert-flo/ravn-trio): instala 
 
 ## Fuente y actualización automática
 
-`robert-flo/ravn-trio` es público: el PKGBUILD baja el archivo del tag
-(`https://github.com/robert-flo/ravn-trio/archive/refs/tags/v${pkgver}.tar.gz`) y lo
+`robert-flo/aur-trio` es público: el PKGBUILD baja el archivo del tag
+(`https://github.com/robert-flo/aur-trio/archive/refs/tags/v${pkgver}.tar.gz`) y lo
 verifica con el `sha256sums` fijado. No hay tarball en este repo.
 
 Cadena sin pasos manuales:
 
-1. ravn-trio crea el GitHub Release de cada versión (`release.yml`) y despacha
+1. aur-trio crea el GitHub Release de cada versión (`release.yml`) y despacha
    `upstream-released` acá; el cron diario de `update-upstream.yml` es la red.
 2. `update-upstream.yml` compara el release con el PKGBUILD (`scripts/check_upstream.sh`),
    sube `pkgver`/`sha256sums` (`scripts/update_package.sh`), regenera `.SRCINFO`,
